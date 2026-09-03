@@ -38,7 +38,8 @@ This Tool shows you how many multipliers the lucky plane will fly to make it eas
 
 ## Preview
 
-![aviator](https://github.com/MuckPro/aviat/assets/138373919/57c4ba1a-bd7e-4621-97b7-225c987c6a67)
+![aviator](https://github.com/MuckPro/aviat/assets/138373919/57c4ba1a-bd7e-4621-97b7-22
+5c987c6a67)
 
 
 ![proof](https://github.com/MuckPro/aviat/assets/138373919/086675dc-8e78-41a7-a807-f5c601c49ea0)
@@ -48,8 +49,7 @@ This Tool shows you how many multipliers the lucky plane will fly to make it eas
 
 https://github.com/MuckPro/aviat/assets/138373919/85f98df3-3a62-446c-b522-857b85b27a7f
 
-## Attention
-I advise you to use this vehicle without attracting attention. Or your account may be blocked.
+## Attentionadvise you to use this vehicle without attracting attention. Or your account may be blocked.
  
 ![av-compass](https://github.com/MuckPro/aviat/assets/138373919/539b2a2a-9f54-4dd4-a3d6-e066ff71eb87)
 
